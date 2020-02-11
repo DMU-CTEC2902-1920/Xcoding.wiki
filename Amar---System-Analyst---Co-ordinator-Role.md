@@ -1,0 +1,1 @@
+The role I have chosen to in this assignment is the System Analyst / Co-ordinator role. I have chosen this role as I believe I will be of more use to the team as I am not as confident with my coding abilities as I am with creating the documentation such as use case diagrams, and UML / Class diagrams. 
