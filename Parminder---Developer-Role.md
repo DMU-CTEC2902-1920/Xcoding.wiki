@@ -1,0 +1,3 @@
+I have chosen to do this role because in my experience within the other modules i have done in the past I realised i have quite a bit of knowledge of coding therefore I think I'll be suitable for this role.
+within the other modules I've done, I've picked up a lot of knowledge therefore I'll be able to put it into great use.
+For this Assignment, I will be coding, troubleshooting as well as helping others in my group to get work done to a high standard.
