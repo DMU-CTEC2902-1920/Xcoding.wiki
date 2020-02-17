@@ -1,1 +1,1 @@
-In the team, I will be responsible for designing the presentation layer along with linking the data layer. I will also help Parminder with any issues and improvements that are suggested by the team.
+In the team, I will be responsible for assisting with the development of the data, logic and presentation layer of the system. I will also help Parminder with any issues and improvements that are suggested by the team.
