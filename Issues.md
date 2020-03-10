@@ -1,0 +1,1 @@
+Issues have been processed and they will continue to be processed if anything seems to popup, this would be anything new being included in the project as well as any general issues that the developers may come across. These issues will also be marked as closed or open when they have or have not been resolved an anything that issues that come up again will be reopened. 
